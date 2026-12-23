@@ -9,6 +9,7 @@ Infrastructure as Code for a small bare-metal Kubernetes homelab. This repositor
 > - [Part 1: Physical Network](https://www.linkedin.com/pulse/kubernetes-homelab-part-1-physical-network-rasul-abdulmagomedov-vafwe/)
 > - [Part 2: Automating Proxmox Installation with PXE/iPXE](https://www.linkedin.com/pulse/kubernetes-homelab-part-2-automating-proxmox-pxe-abdulmagomedov-fieqe/)
 > - [Part 3: Automating Proxmox and Provisioning Ubuntu VMs](https://www.linkedin.com/pulse/kubernetes-homelab-part-3-automating-proxmox-ubuntu-abdulmagomedov-ovk8e/)
+> - [Part 4: Configuring Ubuntu and Installing Kubernetes with Ansible](https://www.linkedin.com/pulse/kubernetes-homelab-part-4-configuring-ubuntu-ansible-abdulmagomedov-oxoje/)
 >
 > The example below shows the network setup used throughout the article
 > ![k8-network](/media/k8-network.png)
